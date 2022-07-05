@@ -1,0 +1,1 @@
+jenkins ：java -jar /usr/share/java/jenkins.war --httpPort=8888
