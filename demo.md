@@ -1,0 +1,1 @@
+https://github.com/Statemood/simple-java-maven-app
